@@ -21,7 +21,7 @@ Before starting this exercise, ensure you have:
 7. Provide details for CA Certificate and also you can view certificate details.
 ![Navigate to API Keys](img/add_cert_details.png){:style="height:500px;width:900px"}
 8. Click on Save button.
-9. Now you can create a DeviceType ([Steps to create DeviceType](../../monitor_device_devicetype_setup_9.1/docs/overview_configuration.md)) and devices ([Steps to create Device](../../monitor_device_devicetype_setup_9.1/docs/add_edit_device.md#add-device)).
+9. Now you can create a DeviceType ([Steps to create DeviceType](../../monitor_device_devicetype_setup_9.1/overview_configuration/)) and devices ([Steps to create Device](../../monitor_device_devicetype_setup_9.1/add_edit_device/#add-device)).
 10. New device has username and password(token) is generated. Keep those username and password for future use.
 11. Generate certificates for device and devicetype and add CA certificate in the system and keep client certificate and key for further device authentication.
     11.1. `mkdir -p ~/work/mas/ca/simple`
@@ -32,7 +32,7 @@ Before starting this exercise, ensure you have:
     11.6. `openssl req -new -key jonkafkatest1.key -out jonkafkatest1.csr -sha256 -subj "/C=UK/ST=Hampshire/L=Winchester/O=JonTmp/CN=d:<deviceType>:<deviceId>"`
     11.7. `openssl x509 -req -in jonkafkatest1.csr -CA ca.crt -CAkey ca.key -out jonkafkatest1.crt -days 825 -sha256`
 
-12. Add metric and event on device type ([Steps to add metric](../../monitor_device_devicetype_setup_9.1/docs/add_metrics.md#add-metrics)).
+12. Add metric and event on device type ([Steps to add metric](../../monitor_device_devicetype_setup_9.1/add_metrics/#add-metrics)).
 13. Now you can use **Swagger UI** (Selecy `API Docs Menu` and select `HTTP Messaging API` click on `View APIs`) or any messaging tool like MQTTX to test device authentication using username and password.
 14. User needs to provide username and token(password) and client certificate and client key for device authentication.
 15. Provide parameters and topic for device and send data.

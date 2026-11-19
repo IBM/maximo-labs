@@ -16,9 +16,9 @@ Before starting this exercise, ensure you have:
 ![Navigate to API Keys](img/ApikeyPopup.png){:style="height:500px;width:900px"}
 6. `Download` the generated API key and store it securely (e.g., in a password manager or secure vault)
 ![Navigate to API Keys](img/DownloadApiKey.png){:style="height:500px;width:900px"}
-7. Follow create a DeviceType ([Steps to create DeviceType](../../monitor_device_devicetype_setup_9.1/docs/overview_configuration.md)) and devices ([Steps to create Device](../../monitor_device_devicetype_setup_9.1/docs/add_edit_device.md#add-device))
+7. Follow create a DeviceType ([Steps to create DeviceType](../../monitor_device_devicetype_setup_9.1/overview_configuration/)) and devices ([Steps to create Device](../../monitor_device_devicetype_setup_9.1/add_edit_device/#add-device))
 8. Use API Key and Token for device authentication.
-9. Add metric and event on device type ([Steps to add metric](../../monitor_device_devicetype_setup_9.1/docs/add_metrics.md#add-metrics))
+9. Add metric and event on device type ([Steps to add metric](../../monitor_device_devicetype_setup_9.1/add_metrics/#add-metrics))
 10. ## Test Your API Key
 You can test your API key using a simple curl command:
 

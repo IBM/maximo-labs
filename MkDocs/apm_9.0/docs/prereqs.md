@@ -8,7 +8,7 @@ This Hands on Lab requires:
 
 * Network Access to a Maximo Application Suite v9 environment. 
 
-* Internet access to these [lab instructions](https://ibm.github.io/maximo-labs/apm_8.7/)
+* Internet access to these [lab instructions](https://ibm.github.io/maximo-labs/apm_9.0/)
 
 * User access to a Maximo Application Suite environment.  Your Exercise facilitator can provide you with the information to access the environment.
 
