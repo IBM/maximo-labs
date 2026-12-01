@@ -29,7 +29,7 @@ Run the command in the MAS CLI docker container:</br>
 
 ### Prepare for Installation
 
-Define the required environment variables according to [MAS DevOps Ansible Playbook for adding IoT](https://ibm-mas.github.io/ansible-devops/playbooks/oneclick-iot/){target=_blank} using the MAS CLI docker container.
+Define the required environment variables according to [MAS DevOps Ansible Playbook for adding IoT](https://ibm-mas.github.io/ansible-devops/playbooks/mas-iot/){target=_blank} using the MAS CLI docker container.
 
 First extract the existing MAS License File from your MAS environement and define MAS_CONFIG_DIR:
 ````

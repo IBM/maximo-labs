@@ -347,6 +347,6 @@ See the [Copyright page](copyright.md) for how the Maximo Hands-on Labs are lice
 
 ---
 
-### UPDATED: 2026-11-20
+### UPDATED: 2026-12-01
 
 ---

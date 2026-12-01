@@ -35,10 +35,11 @@
 
 |Date      |By             | Description                                                                            |
 |:---------|:--------------|:---------------------------------------------------------------------------------------|
+|2026-12-01|The Maximo Guys  |Fix broken links and image references in several labs.  |
 |2026-11-20|Jan Ekstrøm    |Added an IBM Maximo Labs banner on the main page.  |
 |2026-10-27|Triparna Kar    |Added the initial version of [Maximo Monitor Juniper Mist Integration Lab](../monitor_juniper_mist_integration_9.2/) for MAS 9.2. |
 |2026-06-23|Jan Ekstrøm    |Fixed minor Maximo Labs structural details and re-deployed Maximo Labs.  |
-|2026-06-23|Pradipkumar Jinjala    |Added the initial version of [Maximo Monitor IoTP Re-Architecture Lab](../monitor-iot-re-architecture_9.2/) for MAS 9.2. |
+|2026-06-23|Pradipkumar Jinjala    |Added the initial version of [Maximo Monitor IoTP Re-Architecture Lab](../monitor_iot_re-architecture_9.2/) for MAS 9.2. |
 |2026-06-19|Margi Shah | Added the initial version of [Maximo Monitor DataIngest](../monitor_dataingest_9.2/) for MAS 9.2.|
 |2026-06-18|Abinav TV | Added the initial version of [Maximo Monitor Managed Gateway Fallback](../monitor_managed_gw_fallback-system_9.2/) for MAS 9.2.|
 |2026-06-18|Tirth Patel    | Added the initial version of [Maximo Monitor Parent Level Aggregation Lab](../monitor_parent_level_aggregation_9.1/) for MAS 9.1.|
@@ -70,8 +71,8 @@
 |2024-08-30|Jan Ekstrøm    |Added the [Maximo Monitor Installation Lab](../monitor_installation/).                  |
 |2024-08-30|Jan Ekstrøm    |Updated the [MAS TechZone Base Certified Image lab](../mas_techzone_base/).             |
 |2024-08-21|Jan Ekstrøm    |Added the [MAS TechZone Base Certified Image lab](../mas_techzone_base/).               |
-|2024-08-20|Jan Ekstrøm    |Updated the [Maximo Monitor Managed Gateway lab](../monitor_managed_gateway_9.0/).      |
-|2024-06-21|Jan Ekstrøm    |Added the [Maximo Monitor Managed Gateway lab](../monitor_managed_gateway_9.0/).        |
+|2024-08-20|Jan Ekstrøm    |Updated the [Maximo Monitor Managed Gateway lab](../monitor_managed_gw_modbus_9.0/).      |
+|2024-06-21|Jan Ekstrøm    |Added the [Maximo Monitor Managed Gateway lab](../monitor_managed_gw_modbus_9.0/).        |
 |2024-06-06|Jan Ekstrøm    |Updated the [Maximo Monitor Modbus Simulator lab](../monitor_modbus_simulator/) to support Apple Silicon (ARM) as well as x86 chip architecture.|
 |2024-05-29|Carlos Ferreira|Added the MAS 9.0 APM lab (Under Development).                                          |
 |2024-04-23|Jan Ekstrøm    |Updated the [Edge Data Collector lab](../edc_8.11/) to use a new modbus simulator.      |
