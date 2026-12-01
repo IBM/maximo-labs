@@ -11,7 +11,7 @@ This Hands on Lab requires:
 
 * Access to a Maximo Application Suite (MAS) v9 environment or the version of MAS required for the lab you choose. Request access from your instructor. 
 
-* Internet access to these [lab instructions](https://ibm.github.io/maximo-labs/apm_8.7/)
+* Internet access to these [lab instructions](https://ibm.github.io/maximo-labs/apm_8.11/)
 
 * User access to a Maximo Application Suite environment.  Your Exercise facilitator can provide you with the information to access the environment.
 

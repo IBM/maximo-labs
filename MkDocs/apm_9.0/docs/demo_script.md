@@ -304,7 +304,7 @@ You will drill-down through each of these charts to see the assets details of ea
 1. On the Failure rate per manufacture click on the manufacturer `PUMPSRUS` to see the failures by that manufacturer. Clicking on the manufacturer Boggs shows a 100% failure rate.  So all assets from Boggs have failed.
 ![drill_in_failure_rate](img/drillin_view_charts_failure_rate.png)
 2. On the Failure rate per manufacture click on the manufacturer `PUMPCO` to see the failures by that manufacturer. 
-3. Return to the charts page by using the breadcrumb at the top of the page. Click on the `Assets` breadcrumb to return to the charts page. ![assets_charts_breadcrumbs](img/apm_9.0/assets_charts_breadcrumbs.png)
+3. Return to the charts page by using the breadcrumb at the top of the page. Click on the `Assets` breadcrumb to return to the charts page. ![assets_charts_breadcrumbs](img/assets_charts_breadcrumbs.png)
 
 
 ####  Mean time between failure chart

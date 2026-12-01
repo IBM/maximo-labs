@@ -30,10 +30,10 @@ Before starting this exercise, ensure you have:
 8. Provide details for CA Certificate and also you can view certificate details.
 ![Navigate to API Keys](img/add_cert_details.png){:style="height:500px;width:900px"}
 9. Click on Save button.
-10. Now you can create a DeviceType ([Steps to create DeviceType](../../monitor_device_devicetype_setup_9.1/docs/overview_configuration.md)) and devices ([Steps to create Device](../../monitor_device_devicetype_setup_9.1/docs/add_edit_device.md#add-device)).
+10. Now you can create a DeviceType ([Steps to create DeviceType](../../monitor_device_devicetype_setup_9.1/overview_configuration/)) and devices ([Steps to create Device](../../monitor_device_devicetype_setup_9.1/add_edit_device/#add-device)).
 11. New device has username and password(token) is generated. Keep those username and password for future use.
 12. Or you can generate certificates for device and devicetype and add CA certificate in the system and keep client certificate and key for further device authentication.
-13. Add metric and event on device type ([Steps to add metric](../../monitor_device_devicetype_setup_9.1/docs/add_metrics.md#add-metrics)).
+13. Add metric and event on device type ([Steps to add metric](../../monitor_device_devicetype_setup_9.1/add_metrics/#add-metrics)).
 14. Now you can use **Swagger UI** (Selecy `API Docs Menu` and select `HTTP Messaging API` click on `View APIs`) or any messaging tool like MQTTX to test device authentication using username and password.
 15. User needs to provide either username and password or certificate and key for device authentication.
 16. Provide parameters and topic for device and send data.

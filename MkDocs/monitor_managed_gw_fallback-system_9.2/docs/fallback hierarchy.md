@@ -180,8 +180,8 @@ The following steps are required before validating the fallback behavior:
 
 For detailed steps, refer to the following exercises:
 
-- [How to Create Managed Gateway](/monitor_managed_gw_modbus_9.1/create_gateway/)
-- [How to Add Device from Device Library](/monitor_managed_gw_modbus_9.1/add_device_2/)
+- [How to Create Managed Gateway](../../monitor_managed_gw_modbus_9.1/create_gateway/)
+- [How to Add Device from Device Library](../../monitor_managed_gw_modbus_9.1/add_device_2/)
 
 After completing the above setup, continue with the fallback system validation steps.
 

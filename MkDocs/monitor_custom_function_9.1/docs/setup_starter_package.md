@@ -15,7 +15,7 @@ This Exercise requires that you have:
 
 #### Setup Starter Package
 <ol>
-  <li>Clone the <a href='https://github.com/ibm-watson-iot/functions/tree/'> HelloWorld starter package </a>.</li>
+  <li>Clone the <a href='https://github.com/ibm-watson-iot/functions/tree/starter_package'> HelloWorld starter package </a>.</li>
   <li>Open a terminal window.</li>
   <li>Make a new project folder for the starter package. For example, mkdir custom_function.</li>
   <li>Change to the project directory. For example, cd custom_function.</li>
